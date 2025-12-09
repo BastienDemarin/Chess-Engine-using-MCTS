@@ -1,13 +1,8 @@
 # Python Chess – Moteur d’échecs avec Pygame + MCTS + Stockfish
 
-<div align="center">
 
 **Aperçu de l’interface (image ici)**  
-*(screenshot/board_example.png)*
-
-</div>
-
----
+![board_example](screenshot/board_example.png)
 
 ## Description du projet
 
