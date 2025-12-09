@@ -3,7 +3,7 @@
 <div align="center">
 
 **Aperçu de l’interface (image ici)**  
-*(Insérez ici une capture d’écran du plateau d'échecs)*
+*(screenshot/board_example.png)*
 
 </div>
 
@@ -33,7 +33,7 @@ Ce projet est idéal pour comprendre :
 ---
 
 ## Structure du projet
-
+```
 python_chess/
 │
 ├── stockfish/
@@ -54,7 +54,7 @@ python_chess/
 │ └── play_computer.py # Mode Joueur vs IA (MCTS)
 │
 └── README.md
-
+```
 
 ---
 
